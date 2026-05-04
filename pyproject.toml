@@ -22,7 +22,7 @@ dependencies = [
     "torch>=2.5.0",
     "torchvision>=0.24.1",
     "transformers>=4.56.2,<6.0.0",
-    "typer>=0.20.0,<0.25.0",
+    "typer>=0.20.0,<0.26.0",
     "tqdm",
     "psutil>=5.9.0",
     "packaging",
